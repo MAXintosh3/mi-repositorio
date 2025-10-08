@@ -1,0 +1,165 @@
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+header {
+  background-color:black
+
+;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+
+ 
+  
+
+.logo img {
+  height: 100px; 
+}
+
+
+
+
+header.header {
+  display: flex;
+  align-items: center;        /* Centra verticalmente */
+  justify-content: space-between; /* Logo a la izquierda, nav a la derecha */
+  padding: 10px 20px;
+}
+
+header.header h1 {
+  flex: 1;                   /* Ocupa el espacio entre logo y nav */
+  text-align: center;        /* Centra el texto */
+  margin: 0;
+}
+
+header.header .logo img {
+  height: 50px;              /* Ajusta según necesites */
+}
+
+header.header nav ul {
+  display: flex;
+  gap: 20px;                 /* Espacio entre enlaces */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header.header nav a {
+  text-decoration: none;
+  color: #333;               /* Cambia según diseño */
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+}
+
+#inicio {
+  background-color: #732111;
+  color: white;
+  text-align: center;
+}
+
+.productos-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
+.reseñas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.reseña {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+button {
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1c5980;
+}
+
+h2,h3 {
+  text-align: center;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .productos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+```

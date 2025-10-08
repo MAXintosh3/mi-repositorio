@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de cafe e infusiones</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+
+    <h1>Tienda de Café e Infusiones</h1>
+<div class="logo">
+    <img src="img/logo.png" alt="Nombre de la tienda">
+  </div>
+
+    <nav>
+      <ul>
+        <li><a href="Index.html">Inicio</a></li>
+        <li><a href="pages/productos.html">Productos</a></li>
+        <li><a href="pages/reseña.html">Faqs</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Descubre un mundo de aromas y sabores que despiertan tus sentidos. En nuestra tienda encontrarás cafés seleccionados y
+ una variedad de infusiones que transforman cada momento en una experiencia única. 
+Desde la primera taza, te invitamos a relajarte, disfrutar y dejar que cada sorbo cuente su propia historia.</p>
+      
+<iframe width="560" height="315" 
+ src="https://www.youtube.com/embed/_eDXK2OSYog" 
+    title="YouTube video player" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+</iframe>
+    </section>
+
+    <section id="">
+      <h2>Productos</h2>
+      <div class="productos-container">
+        <div class="card">
+          <img src="img/1.jpg" alt="Producto 1">
+          <h3>Cafe</h3>
+          <p>Disfrutá de nuestros cafés seleccionados.</p>
+        </div>
+        <div class="card">
+          <img src="img/2.jpg" alt="Producto 2">
+          <h3>té</h3>
+          <p>Disfrutá de nuestros tés seleccionados</p>
+        </div>
+        <div class="card">
+          <img src="img/3.jpg" alt="Producto 3">
+          <h3>Acessorios</h3>
+          <p>Encontrá acessorios para tus infusiones</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reseñas">
+      <h2>Reseñas</h2>
+      <div class="reseñas-grid">
+        <div class="reseña">"Variedad de productos disponibles online y pago sencillo. Cumplen con los tiempos de entrega."</div>
+        <div class="reseña">"Buen servicio de tienda virtual: fácil de navegar, opciones claras y productos bien embalados."</div>
+        <div class="reseña">"Atención al cliente destacable."</div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form action="https://formspree.io/f/xovklrvv" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" name="email" id="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea name="mensaje" id="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 tienda de café</p>
+  </footer>
+</body>
+</html>
